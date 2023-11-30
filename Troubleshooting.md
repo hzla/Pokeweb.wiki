@@ -8,6 +8,7 @@
 - [My rom loaded, but some of the editors are giving errors.](#my-rom-loaded-but-some-of-the-editors-are-giving-errors)
 - [I'm trying to import a rom that's been edited by SwissArmyKnife.](#im-trying-to-import-a-rom-thats-been-edited-by-swissarmyknife)
 - [My rom is crashing after exporting](#my-rom-is-crashing-after-exporting)
+- [I get an error page when exporting from the pokeweb website](#my-rom-is-crashing-after-exporting)
 - [I can't patch my rom using the exported xdelta from the pokeweb website](#my-rom-is-crashing-after-exporting-1)
 - [My issue wasn't addressed above](#my-issue-wasnt-addressed-above)
 
@@ -69,6 +70,10 @@ Delete the above lines and save the file.
 ## My rom is crashing after exporting
 
 If your rom has been been edited by other tools before, try setting "output_arm9" to "false" in session_settings.json. This value is set to "false" by default. 
+
+## I get an error page while trying to export from the pokeweb website
+
+Go to the Kingdom of DS Hacking discord #pokeweb-support channel, and post your project name/ issues you're having 
 
 ## My rom is crashing after exporting
 
