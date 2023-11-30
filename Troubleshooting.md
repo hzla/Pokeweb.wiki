@@ -8,7 +8,7 @@
 - [My rom loaded, but some of the editors are giving errors.](#my-rom-loaded-but-some-of-the-editors-are-giving-errors)
 - [I'm trying to import a rom that's been edited by SwissArmyKnife.](#im-trying-to-import-a-rom-thats-been-edited-by-swissarmyknife)
 - [My rom is crashing after exporting](#my-rom-is-crashing-after-exporting)
-- [I can't patch my rom using the exported xdelta from the pokeweb website]
+- [I can't patch my rom using the exported xdelta from the pokeweb website](#my-rom-is-crashing-after-exporting-1)
 - [My issue wasn't addressed above](#my-issue-wasnt-addressed-above)
 
 
