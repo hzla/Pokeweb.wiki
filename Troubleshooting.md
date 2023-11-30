@@ -8,6 +8,7 @@
 - [My rom loaded, but some of the editors are giving errors.](#my-rom-loaded-but-some-of-the-editors-are-giving-errors)
 - [I'm trying to import a rom that's been edited by SwissArmyKnife.](#im-trying-to-import-a-rom-thats-been-edited-by-swissarmyknife)
 - [My rom is crashing after exporting](#my-rom-is-crashing-after-exporting)
+- [I can't patch my rom using the exported xdelta from the pokeweb website]
 - [My issue wasn't addressed above](#my-issue-wasnt-addressed-above)
 
 
@@ -68,6 +69,10 @@ Delete the above lines and save the file.
 ## My rom is crashing after exporting
 
 If your rom has been been edited by other tools before, try setting "output_arm9" to "false" in session_settings.json. This value is set to "false" by default. 
+
+## My rom is crashing after exporting
+
+Make sure you are using a clean base rom from the Kingdom of DS Hacking discord #game-downloads channel. Make sure you are using this version of xdeltaUI: https://www.romhacking.net/utilities/598/
 
 ## My issue wasn't addressed above
 
